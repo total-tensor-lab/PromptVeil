@@ -139,6 +139,20 @@ def _mask_in_gstin(value: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# Belgium-specific masking helpers
+# ---------------------------------------------------------------------------
+
+def _mask_be_national_number(value: str) -> str:
+    """Mask a Belgian national register number, keeping only the check digits.
+
+    Example: ``85.07.30-033.28`` → ``XX.XX.XX-XXX.28``
+    """
+    digits = re.sub(r"\D", "", value)
+    last_two = digits[-2:] if len(digits) >= 2 else "**"
+    return f"XX.XX.XX-XXX.{last_two}"
+
+
+# ---------------------------------------------------------------------------
 # US-specific masking helpers
 # ---------------------------------------------------------------------------
 
@@ -189,6 +203,8 @@ _MASKERS: Dict[str, Callable[[str], str]] = {
     "in_voter_id": _mask_in_voter_id,
     "in_ifsc": _mask_in_ifsc,
     "in_gstin": _mask_in_gstin,
+    # Belgium-specific
+    "be_national_number": _mask_be_national_number,
     # US-specific
     "ssn": _mask_ssn,
     "us_passport": _mask_us_passport,
