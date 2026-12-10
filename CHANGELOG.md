@@ -4,6 +4,12 @@ All notable changes to PromptVeil are documented here.
 
 ## [Unreleased]
 
+### Added
+
+- `BelgiumDetector` for Belgian national register numbers
+  (`be_national_number`), with modulo-97 checksum validation, including the
+  2000+ variant.
+
 ## [0.3.0] - 2026-11-22
 
 The library API is unchanged from 0.2.0. This release adds a live demo,
