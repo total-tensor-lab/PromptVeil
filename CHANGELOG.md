@@ -4,6 +4,10 @@ All notable changes to PromptVeil are documented here.
 
 ## [Unreleased]
 
+### Fixed
+
+- Export `USDetector` from `promptveil.detector` alongside the other built-in detectors.
+
 ## [0.3.0] - 2026-11-22
 
 The library API is unchanged from 0.2.0. This release adds a live demo,
