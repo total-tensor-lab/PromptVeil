@@ -3,5 +3,6 @@
 from .base import BaseDetector, DetectedEntity
 from .india_detector import IndiaDetector
 from .regex_detector import RegexDetector
+from .us_detector import USDetector
 
-__all__ = ["BaseDetector", "DetectedEntity", "RegexDetector", "IndiaDetector"]
+__all__ = ["BaseDetector", "DetectedEntity", "RegexDetector", "IndiaDetector", "USDetector"]

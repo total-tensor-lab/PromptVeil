@@ -13,8 +13,7 @@ starting with an underscore, is internal.
 | `promptveil.policy` | [`Action`](#action), [`Rule`](#rule), [`PolicyConfig`](#policyconfig) |
 | `promptveil.config` | [`load_config`](#load_config) |
 | `promptveil.profiles` | [`load_profile`](#load_profile), [`available_profiles`](#available_profiles), [`Profile`](#profile) |
-| `promptveil.detector` | [`BaseDetector`](#basedetector), [`DetectedEntity`](#detectedentity), [`RegexDetector`](#built-in-detectors), [`IndiaDetector`](#built-in-detectors) |
-| `promptveil.detector.us_detector` | [`USDetector`](#built-in-detectors) |
+| `promptveil.detector` | [`BaseDetector`](#basedetector), [`DetectedEntity`](#detectedentity), [`RegexDetector`](#built-in-detectors), [`IndiaDetector`](#built-in-detectors), [`USDetector`](#built-in-detectors) |
 | `promptveil.logger` | [`AuditLogger`](#auditlogger) |
 | `promptveil.adapters` | [`wrap_openai`](#wrap_openai), [`get_langchain_callback`](#get_langchain_callback) |
 | `promptveil.middleware` | [`PromptVeilMiddleware`](#promptveilmiddleware) |
@@ -328,8 +327,7 @@ Dataclass with the fields `name: str`, `policy: PolicyConfig`, and
 
 ## Detectors
 
-Import these from `promptveil.detector`, except `USDetector`, which is in
-`promptveil.detector.us_detector`.
+Import all built-in detectors from `promptveil.detector`.
 
 ### Built-in detectors
 
