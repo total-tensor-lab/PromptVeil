@@ -12,9 +12,7 @@
 [Roadmap](ROADMAP.md) ·
 [Discussions](https://github.com/total-tensor-lab/PromptVeil/discussions)
 
-<!-- TODO(launch): record the Hugging Face Space and save it as docs/assets/demo.gif, then replace this comment with:
-<p align="center"><img src="docs/assets/demo.gif" alt="PromptVeil masking an email and blocking a credit card in the live demo" width="720"></p>
--->
+<p align="center"><img src="https://raw.githubusercontent.com/total-tensor-lab/PromptVeil/master/docs/assets/demo.gif" alt="PromptVeil masking an email and blocking a credit card in the live demo" width="720"></p>
 
 PromptVeil intercepts prompts **before** they reach an LLM API, detects
 sensitive information (PII, secrets), applies configurable policies
